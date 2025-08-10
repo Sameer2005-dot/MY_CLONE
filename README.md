@@ -30,7 +30,9 @@ Just open index.html in any browser.
 <img width="1919" height="493" alt="image" src="https://github.com/user-attachments/assets/a19e9da2-cfb5-458f-afab-920cfcdb30c2" />
 
 - Here is shop-section
-- <img width="1906" height="1140" alt="image" src="https://github.com/user-attachments/assets/3281a3fe-76fa-4365-b2d6-3310f3dbbd7b" />
+<img width="1906" height="1140" alt="image" src="https://github.com/user-attachments/assets/3281a3fe-76fa-4365-b2d6-3310f3dbbd7b" />
 
+- Here is the footer part of my Amazon_Clone
+<img width="1919" height="715" alt="image" src="https://github.com/user-attachments/assets/22e78be3-acdd-4239-9c9c-58d5103209a7" />
 
 
