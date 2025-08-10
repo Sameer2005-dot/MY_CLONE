@@ -18,6 +18,16 @@ This is a simple front-end clone of the Amazon homepage using only HTML and CSS.
 
 Just open index.html in any browser.
 
-## Screenshot
+## Screenshots
 
-(Add screenshot here later if needed)
+- Here is my navbar of amazon_clone
+<img width="1919" height="157" alt="image" src="https://github.com/user-attachments/assets/7ac7132b-3fe8-4e83-9494-665de76042a3" />
+
+- Here is my panel
+<img width="1919" height="49" alt="image" src="https://github.com/user-attachments/assets/87c0dd26-a016-4a0a-a5f5-7934b6f5a86b" />
+
+- Here is my hero-section
+<img width="1919" height="493" alt="image" src="https://github.com/user-attachments/assets/a19e9da2-cfb5-458f-afab-920cfcdb30c2" />
+
+
+
