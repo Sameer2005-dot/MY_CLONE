@@ -26,8 +26,10 @@ Just open index.html in any browser.
 - Here is my panel
 <img width="1919" height="49" alt="image" src="https://github.com/user-attachments/assets/87c0dd26-a016-4a0a-a5f5-7934b6f5a86b" />
 
-- Here is my hero-section
+- Here is hero-section
 <img width="1919" height="493" alt="image" src="https://github.com/user-attachments/assets/a19e9da2-cfb5-458f-afab-920cfcdb30c2" />
 
+- Here is shop-section
+- <img width="1906" height="1140" alt="image" src="https://github.com/user-attachments/assets/3281a3fe-76fa-4365-b2d6-3310f3dbbd7b" />
 
 
