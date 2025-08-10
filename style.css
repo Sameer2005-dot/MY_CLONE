@@ -146,3 +146,30 @@ span{
     padding-top: 20px;
     font-weight: 700;
 }
+
+/* Now Here Styling panel */
+
+.panel {
+    height: 40px;
+    background-color: #222f3d;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    color: white;
+}
+
+.panel-opts p {
+    display: inline;
+    margin-left: 15px;
+}
+
+.panel-opts {
+    width: 70%;
+    font-size: 0.85rem;
+}
+
+.panel-deals {
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
