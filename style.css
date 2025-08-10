@@ -173,3 +173,31 @@ span{
     font-weight: 700;
 }
 
+/* Now Styling herosection here */
+
+.hero-section {
+    background-image: url("/Pictures/hero_img.jpg");
+    background-size: cover;
+    height: 400px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+}
+
+.hero-message {
+    background-color: #f5f6f6;
+    color: #0f1111;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.85rem;
+    width: 95%;
+    margin-bottom: 100px;
+}
+
+.hero-message a {
+    color: #007185;
+    text-decoration: none;
+}
