@@ -21,7 +21,7 @@
 }
 
 .logo {
-    background-image: url("/Pictures/Amazon-Logo.png");
+    background-image: url("Pictures/Amazon-Logo.png");
     background-size: cover;
     height: 30px;
     width: 100%;
