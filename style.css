@@ -176,7 +176,7 @@ span{
 /* Now Styling herosection here */
 
 .hero-section {
-    background-image: url("/Pictures/hero_img.jpg");
+    background-image: url("Pictures/hero_img.jpg");
     background-size: cover;
     height: 400px;
     width: 100%;
@@ -280,7 +280,7 @@ ul a {
 }
 
 .foot-logo {
-    background-image: url("/Pictures/Amazon-Logo.png");
+    background-image: url("Pictures/Amazon-Logo.png");
     background-size: cover;
     height: 30px;
     width: 100px;
