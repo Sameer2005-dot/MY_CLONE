@@ -21,7 +21,7 @@
 }
 
 .logo {
-    background-image: url("Pictures/Amazon-Logo.png");
+    background-image: url("Pictures/my-logo.png");
     background-size: cover;
     height: 30px;
     width: 100%;
@@ -280,7 +280,7 @@ ul a {
 }
 
 .foot-logo {
-    background-image: url("Pictures/Amazon-Logo.png");
+    background-image: url("Pictures/my-logo.png");
     background-size: cover;
     height: 30px;
     width: 100px;
